@@ -6,7 +6,9 @@ For our EDS project, we worked on predicting whether an online shopping order ma
 
 TEAM: Ctrl Beyond
 TEAM NUMBER 19
+
 TEAM MEMBERS:
+
 se24umcs016 Vallabhaneni Indusri
 
 se24umcs027 - L.Usha Sree
