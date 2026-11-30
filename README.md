@@ -86,16 +86,12 @@ The `Results` folder contains the final run outputs used with the presentation, 
 
 The final hold-out ROC-AUC is approximately **0.5934**. This shows that the model has limited predictive performance, so the results should be interpreted carefully.
 
-## Project presentation
-
-- [PowerPoint presentation](01_Final_Presentation.pptx)
-- [PDF presentation](02_Final_Presentation.pdf)
 
 ## Project demonstration
+https://canva.link/8lq1lb2au2tnqyb
 
-**Demonstration video link:** To be added after the team records and uploads the project demonstration.
+**Demonstration video link:** https://youtu.be/WtIfyLbUiSk
 
-The video is a required part of the course submission. Once it is uploaded, add its public link here.
 
 ## References
 
