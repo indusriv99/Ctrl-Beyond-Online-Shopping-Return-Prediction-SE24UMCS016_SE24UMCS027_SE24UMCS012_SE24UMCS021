@@ -4,7 +4,13 @@
 
 For our EDS project, we worked on predicting whether an online shopping order may be returned or not. We used historical e-commerce order data and tried different machine learning models to understand how well the available information can predict returns.
 
-The project is mainly for studying return patterns. The prediction should not be used to reject a customer's genuine return or refund request.
+TEAM: Ctrl Beyond
+TEAM NUMBER 19
+TEAM MEMBERS:
+se24umcs016 Vallabhaneni Indusri
+se24umcs027 - L.Usha Sree
+se24umcs021- Sudhiksha Bonakruthi 
+se24umcs012- Neelima Komperla 
 
 ## Dataset
 
