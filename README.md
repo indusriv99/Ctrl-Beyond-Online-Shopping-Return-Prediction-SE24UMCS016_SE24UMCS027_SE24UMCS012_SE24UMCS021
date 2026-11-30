@@ -9,13 +9,14 @@ TEAM NUMBER 19
 
 TEAM MEMBERS:
 
-se24umcs016 - Vallabhaneni Indusri
+se24umcs016 Vallabhaneni Indusri– Research, Analysis, GitHub and Video demonstartion
 
-se24umcs027 - L.Usha Sree
+se24umcs027 - L.Usha Sree– Dataset and Preprocessing
 
-se24umcs021- Sudhiksha Bonakruthi 
+se24umcs021- Sudhiksha Bonakruthi – Python and ML Development
 
-se24umcs012- Neelima Komperla 
+se24umcs012- Neelima Komperla – Testing and Evaluation
+
 
 ## Dataset
 
