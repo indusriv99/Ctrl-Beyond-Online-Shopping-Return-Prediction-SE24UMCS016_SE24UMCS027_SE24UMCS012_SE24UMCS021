@@ -1,0 +1,2 @@
+Source: https://www.kaggle.com/datasets/hakdevelopment/e-commerce-dataset?resource=download
+These are the cleaned train/test CSV files used for the project experiments.
