@@ -17,6 +17,8 @@ se24umcs021- Sudhiksha Bonakruthi – Python and ML Development
 
 se24umcs012- Neelima Komperla – Testing and Evaluation
 
+demo video: https://youtu.be/WtIfyLbUiSk?si=HSVQulqQZEQseXwr
+
 
 ## Dataset
 
