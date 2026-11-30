@@ -96,7 +96,7 @@ The `Results` folder contains the final run outputs used with the presentation, 
 - Error analysis by category
 - Predictions for the unlabelled test dataset
 
-The final hold-out ROC-AUC is approximately **0.5934**. This shows that the model has limited predictive performance, so the results should be interpreted carefully.
+The final hold-out ROC-AUC is approximately **0.5940**. This shows that the model has limited predictive performance, so the results should be interpreted carefully.
 
 
 ## Project demonstration
